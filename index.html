@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Interactive roadmap of Math 615 graduate linear algebra: course maps, learning paths, definition flashcards, and practice questions.">
+  <title>Math 615 Linear Algebra Roadmap</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="vendor/cytoscape-3.35.0/cytoscape.min.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="site-title"><a href="#/" id="home-link">Math 615 <span class="site-subtitle">Linear Algebra Roadmap</span></a></p>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#/" data-route="home">Home</a></li>
+          <li><a href="#/overview" data-route="overview">Overview map</a></li>
+          <li><a href="#/topics" data-route="topics">Topic maps</a></li>
+          <li><a href="#/expert" data-route="expert">Expert map</a></li>
+          <li><a href="#/paths" data-route="paths">Learning paths</a></li>
+          <li><a href="#/flashcards" data-route="flashcards">Flashcards</a></li>
+          <li><a href="#/practice" data-route="practice">Practice</a></li>
+          <li><a href="#/progress" data-route="progress">My progress</a></li>
+          <li><a href="#/about" data-route="about">About</a></li>
+        </ul>
+      </nav>
+      <a class="framed-only open-full" id="open-full" href="index.html" target="_blank" rel="noopener" hidden>Open in a new tab</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="loading" id="loading">
+      <h1>Math 615 Linear Algebra Roadmap</h1>
+      <p>Loading the course roadmap…</p>
+      <noscript><p class="notice">This roadmap needs JavaScript. The course content is also available from your instructor as written audit documents.</p></noscript>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>Math 615 — Linear Algebra, Bridgewater State University. Course numbering follows the lecture notes.</p>
+    <p>Privacy: no accounts, no tracking, and no data leaves your browser. Progress is saved only on this device. <a href="#/about">About this roadmap</a></p>
+  </footer>
+  <div id="status" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

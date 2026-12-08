@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Blackboard compatibility test · Math 615 Roadmap</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/bbtest.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header"><div class="header-inner"><p class="site-title"><a href="index.html">Math 615 <span class="site-subtitle">Linear Algebra Roadmap</span></a></p></div></header>
+  <main id="main" tabindex="-1">
+    <h1>Blackboard compatibility test</h1>
+    <p class="lede">This page embeds the roadmap exactly as the Blackboard embed code does: an iframe with a title, inside a content column. It then runs automatic checks. Run it on your published site before adding the roadmap to your course.</p>
+
+    <h2>Automatic checks</h2>
+    <div class="btn-row">
+      <button type="button" id="run" class="primary">Run the checks again</button>
+    </div>
+    <p id="summary" class="count" role="status"></p>
+    <ol id="results" class="test-results"></ol>
+
+    <h2>Content-area width</h2>
+    <p>Blackboard content areas are often narrow. Choose a width; the checks run again at that width.</p>
+    <div class="btn-row" role="group" aria-label="Content-area width">
+      <button type="button" data-width="360" aria-pressed="false">Phone (360 px)</button>
+      <button type="button" data-width="768" aria-pressed="false">Tablet (768 px)</button>
+      <button type="button" data-width="1000" aria-pressed="true">Blackboard column (1000 px)</button>
+      <button type="button" data-width="full" aria-pressed="false">Full width</button>
+    </div>
+
+    <h2>Simulated Blackboard item</h2>
+    <div id="bb-column" class="bb-column">
+      <p class="bb-item-title">Week 1 · Course roadmap</p>
+      <iframe id="frame" src="index.html#/overview" title="Math 615 Linear Algebra Roadmap" width="100%" height="850" loading="eager"></iframe>
+      <p><a href="index.html" target="_blank" rel="noopener">Open the Math 615 Linear Algebra Roadmap in a new tab</a></p>
+    </div>
+
+    <h2>Checks to do by hand in Blackboard</h2>
+    <ol>
+      <li>Paste the code from the <a href="embed-code.html">embed code page</a> into a Blackboard item, save it, and open Student Preview.</li>
+      <li>The roadmap loads, and “Open in a new tab” appears in its header.</li>
+      <li>Press Tab repeatedly: focus moves from Blackboard into the roadmap (skip link, then menu) and back out again, with a visible focus outline throughout.</li>
+      <li>Open Practice, answer one question, leave the item, and come back: the answer is still recorded. (If it is not, the browser is blocking storage in embedded pages; students keep progress by using “Open in a new tab”.)</li>
+      <li>On a phone, the roadmap fits the width without sideways scrolling, and the Menu button opens the navigation.</li>
+    </ol>
+  </main>
+</body>
+</html>

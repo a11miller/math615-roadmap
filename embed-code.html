@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Embed code for Blackboard · Math 615 Roadmap</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/embed.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header"><div class="header-inner"><p class="site-title"><a href="index.html">Math 615 <span class="site-subtitle">Linear Algebra Roadmap</span></a></p></div></header>
+  <main id="main" tabindex="-1">
+    <h1>Embed the roadmap in Blackboard</h1>
+    <p class="lede">Copy the code below into a Blackboard item to show the roadmap inside your course. The code includes a link that opens the roadmap in its own tab, which students can use on small screens or if their browser limits embedded pages.</p>
+
+    <h2>1. Check the address</h2>
+    <p>This page fills in the address it was loaded from. If you opened it from your computer instead of your published site, type the published address (it ends with a slash).</p>
+    <div class="toolbar">
+      <div class="field"><label for="site-url">Published roadmap address</label><input id="site-url" type="url" inputmode="url" autocomplete="off" size="48" placeholder="https://your-account.github.io/math615-roadmap/"></div>
+      <div class="field"><label for="start-page">Page students see first</label>
+        <select id="start-page">
+          <option value="">Home</option>
+          <option value="#/overview">Course Overview Map</option>
+          <option value="#/topics">Topic maps</option>
+          <option value="#/expert">Full Expert Map</option>
+          <option value="#/paths">Learning paths</option>
+          <option value="#/flashcards">Definition flashcards</option>
+          <option value="#/practice">Practice questions</option>
+        </select>
+      </div>
+      <div class="field"><label for="frame-height">Height of the embedded area</label>
+        <select id="frame-height">
+          <option value="700">700 pixels</option>
+          <option value="850" selected>850 pixels (recommended)</option>
+          <option value="1000">1000 pixels</option>
+        </select>
+      </div>
+    </div>
+
+    <h2>2. Copy the embed code</h2>
+    <label for="embed-code" class="field-label"><strong>Embed code</strong> (select all and copy, or use the button)</label>
+    <textarea id="embed-code" rows="7" readonly spellcheck="false"></textarea>
+    <div class="btn-row">
+      <button type="button" id="copy-code" class="primary">Copy embed code</button>
+      <button type="button" id="copy-link">Copy the plain link</button>
+    </div>
+    <p id="copy-status" role="status" class="count"></p>
+
+    <h2>3. Paste it into Blackboard</h2>
+    <ol>
+      <li>In your course, add a content item or document where the roadmap should appear.</li>
+      <li>In the text editor, switch to the HTML (source code) view. In most Blackboard editors this is a button labelled “HTML” or shown as &lt;/&gt;.</li>
+      <li>Paste the embed code, switch back, and save.</li>
+      <li>Open the item as a student would (for example with Student Preview) and check that the roadmap loads, that you can use the menu, and that “Open in a new tab” appears at the top right of the roadmap.</li>
+    </ol>
+    <p>If your Blackboard site removes embedded frames, add the plain link as a web link instead. The roadmap works the same way in its own tab.</p>
+
+    <h2>4. Test before you publish</h2>
+    <p>Open the <a href="blackboard-paste-test.html">Blackboard compatibility test page</a> on your published site. It embeds the roadmap the same way Blackboard does and checks loading, navigation, keyboard access, saved progress, and narrow widths.</p>
+
+    <h2>Preview</h2>
+    <p>This is how the embed code renders (it uses the address above):</p>
+    <div id="preview"></div>
+  </main>
+</body>
+</html>
